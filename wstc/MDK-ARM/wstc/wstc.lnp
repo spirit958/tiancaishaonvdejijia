@@ -1,0 +1,24 @@
+--cpu=Cortex-M4.fp
+"wstc\startup_stm32f407xx.o"
+"wstc\main.o"
+"wstc\gpio.o"
+"wstc\stm32f4xx_it.o"
+"wstc\stm32f4xx_hal_msp.o"
+"wstc\stm32f4xx_hal_rcc.o"
+"wstc\stm32f4xx_hal_rcc_ex.o"
+"wstc\stm32f4xx_hal_flash.o"
+"wstc\stm32f4xx_hal_flash_ex.o"
+"wstc\stm32f4xx_hal_flash_ramfunc.o"
+"wstc\stm32f4xx_hal_gpio.o"
+"wstc\stm32f4xx_hal_dma_ex.o"
+"wstc\stm32f4xx_hal_dma.o"
+"wstc\stm32f4xx_hal_pwr.o"
+"wstc\stm32f4xx_hal_pwr_ex.o"
+"wstc\stm32f4xx_hal_cortex.o"
+"wstc\stm32f4xx_hal.o"
+"wstc\stm32f4xx_hal_exti.o"
+"wstc\system_stm32f4xx.o"
+--strict --scatter "wstc\wstc.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "wstc.map" -o wstc\wstc.axf

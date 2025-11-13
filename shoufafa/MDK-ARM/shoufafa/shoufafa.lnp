@@ -1,0 +1,26 @@
+--cpu=Cortex-M4.fp
+"shoufafa\startup_stm32f407xx.o"
+"shoufafa\main.o"
+"shoufafa\gpio.o"
+"shoufafa\usart.o"
+"shoufafa\stm32f4xx_it.o"
+"shoufafa\stm32f4xx_hal_msp.o"
+"shoufafa\stm32f4xx_hal_uart.o"
+"shoufafa\stm32f4xx_hal_rcc.o"
+"shoufafa\stm32f4xx_hal_rcc_ex.o"
+"shoufafa\stm32f4xx_hal_flash.o"
+"shoufafa\stm32f4xx_hal_flash_ex.o"
+"shoufafa\stm32f4xx_hal_flash_ramfunc.o"
+"shoufafa\stm32f4xx_hal_gpio.o"
+"shoufafa\stm32f4xx_hal_dma_ex.o"
+"shoufafa\stm32f4xx_hal_dma.o"
+"shoufafa\stm32f4xx_hal_pwr.o"
+"shoufafa\stm32f4xx_hal_pwr_ex.o"
+"shoufafa\stm32f4xx_hal_cortex.o"
+"shoufafa\stm32f4xx_hal.o"
+"shoufafa\stm32f4xx_hal_exti.o"
+"shoufafa\system_stm32f4xx.o"
+--strict --scatter "shoufafa\shoufafa.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "shoufafa.map" -o shoufafa\shoufafa.axf

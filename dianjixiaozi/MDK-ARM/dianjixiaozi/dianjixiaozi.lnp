@@ -1,0 +1,28 @@
+--cpu=Cortex-M4.fp
+"dianjixiaozi\startup_stm32f407xx.o"
+"dianjixiaozi\main.o"
+"dianjixiaozi\gpio.o"
+"dianjixiaozi\can.o"
+"dianjixiaozi\stm32f4xx_it.o"
+"dianjixiaozi\stm32f4xx_hal_msp.o"
+"dianjixiaozi\stm32f4xx_hal_can.o"
+"dianjixiaozi\stm32f4xx_hal_rcc.o"
+"dianjixiaozi\stm32f4xx_hal_rcc_ex.o"
+"dianjixiaozi\stm32f4xx_hal_flash.o"
+"dianjixiaozi\stm32f4xx_hal_flash_ex.o"
+"dianjixiaozi\stm32f4xx_hal_flash_ramfunc.o"
+"dianjixiaozi\stm32f4xx_hal_gpio.o"
+"dianjixiaozi\stm32f4xx_hal_dma_ex.o"
+"dianjixiaozi\stm32f4xx_hal_dma.o"
+"dianjixiaozi\stm32f4xx_hal_pwr.o"
+"dianjixiaozi\stm32f4xx_hal_pwr_ex.o"
+"dianjixiaozi\stm32f4xx_hal_cortex.o"
+"dianjixiaozi\stm32f4xx_hal.o"
+"dianjixiaozi\stm32f4xx_hal_exti.o"
+"dianjixiaozi\system_stm32f4xx.o"
+"dianjixiaozi\bsp_can_1.o"
+"dianjixiaozi\can_receive_1.o"
+--strict --scatter "dianjixiaozi\dianjixiaozi.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "dianjixiaozi.map" -o dianjixiaozi\dianjixiaozi.axf

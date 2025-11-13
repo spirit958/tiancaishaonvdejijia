@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"pwm-duo\startup_stm32f103xb.o"
+"pwm-duo\main.o"
+"pwm-duo\gpio.o"
+"pwm-duo\tim.o"
+"pwm-duo\stm32f1xx_it.o"
+"pwm-duo\stm32f1xx_hal_msp.o"
+"pwm-duo\stm32f1xx_hal_gpio_ex.o"
+"pwm-duo\stm32f1xx_hal_tim.o"
+"pwm-duo\stm32f1xx_hal_tim_ex.o"
+"pwm-duo\stm32f1xx_hal.o"
+"pwm-duo\stm32f1xx_hal_rcc.o"
+"pwm-duo\stm32f1xx_hal_rcc_ex.o"
+"pwm-duo\stm32f1xx_hal_gpio.o"
+"pwm-duo\stm32f1xx_hal_dma.o"
+"pwm-duo\stm32f1xx_hal_cortex.o"
+"pwm-duo\stm32f1xx_hal_pwr.o"
+"pwm-duo\stm32f1xx_hal_flash.o"
+"pwm-duo\stm32f1xx_hal_flash_ex.o"
+"pwm-duo\stm32f1xx_hal_exti.o"
+"pwm-duo\system_stm32f1xx.o"
+--strict --scatter "pwm-duo\pwm-duo.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "pwm-duo.map" -o pwm-duo\pwm-duo.axf

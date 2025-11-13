@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"04uar\startup_stm32f103xb.o"
+"04uar\main.o"
+"04uar\gpio.o"
+"04uar\usart.o"
+"04uar\stm32f1xx_it.o"
+"04uar\stm32f1xx_hal_msp.o"
+"04uar\stm32f1xx_hal_gpio_ex.o"
+"04uar\stm32f1xx_hal_uart.o"
+"04uar\stm32f1xx_hal.o"
+"04uar\stm32f1xx_hal_rcc.o"
+"04uar\stm32f1xx_hal_rcc_ex.o"
+"04uar\stm32f1xx_hal_gpio.o"
+"04uar\stm32f1xx_hal_dma.o"
+"04uar\stm32f1xx_hal_cortex.o"
+"04uar\stm32f1xx_hal_pwr.o"
+"04uar\stm32f1xx_hal_flash.o"
+"04uar\stm32f1xx_hal_flash_ex.o"
+"04uar\stm32f1xx_hal_exti.o"
+"04uar\system_stm32f1xx.o"
+--strict --scatter "04uar\04uar.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "04uar.map" -o 04uar\04uar.axf
